@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>予算計画（概算）</title>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+        .slide-container {
+            width: 1280px;
+            height: 720px;
+            position: relative;
+            background-color: #f8f9fa;
+        }
+        .header {
+            background-color: #1a3c6e;
+            color: white;
+            padding: 12px 32px;
+            font-size: 28px;
+            font-weight: 700;
+        }
+        .content-area {
+            padding: 16px 32px 12px 32px;
+        }
+        .intro-text {
+            font-size: 13px;
+            color: #495057;
+            margin-bottom: 8px;
+        }
+        .budget-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 12px;
+        }
+        .budget-table th {
+            background-color: #1a3c6e;
+            color: white;
+            padding: 6px 8px;
+            text-align: center;
+            font-weight: 500;
+            border: 1px solid #dee2e6;
+        }
+        .budget-table td {
+            padding: 6px 8px;
+            border: 1px solid #dee2e6;
+            vertical-align: top;
+        }
+        .budget-table tr:nth-child(even) td {
+            background-color: #f1f3f5;
+        }
+        .budget-table tr:nth-child(odd) td {
+            background-color: white;
+        }
+        .category-header {
+            font-weight: 700;
+            color: #2c5282;
+        }
+        .total-row td {
+            background-color: #e2e8f0 !important;
+            font-weight: 700;
+        }
+        .number-cell {
+            text-align: right;
+        }
+        .footer {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background-color: #1a3c6e;
+        }
+        .note {
+            font-size: 12px;
+            color: #6c757d;
+            margin-top: 10px;
+            font-style: italic;
+        }
+        .per-person {
+            font-size: 13px;
+            color: #1a3c6e;
+            font-weight: 600;
+            margin-top: 8px;
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+<div class="slide-container">
+<div class="header">予算計画（概算）</div>
+<div class="content-area">
+<div class="intro-text">
+    美唄市小学6年生20名を対象とした石巻川開き祭り修学旅行プログラム（2泊3日）の予算概算です。総額¥5,849,000、1人あたり約¥292,450となります。
+</div>
+<table class="budget-table">
+<thead>
+<tr>
+<th style="width: 12%;">大項目</th>
+<th style="width: 15%;">中項目</th>
+<th style="width: 12%;">単価</th>
+<th style="width: 7%;">個数</th>
+<th style="width: 7%;">単位</th>
+<th style="width: 12%;">価格</th>
+<th style="width: 35%;">備考</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="category-header" rowspan="3">交通費</td>
+<td>飛行機(往路)</td>
+<td class="number-cell">¥35,000</td>
+<td class="number-cell">22</td>
+<td>人</td>
+<td class="number-cell">¥770,000</td>
+<td>生徒20＋引率2名（早割適用を想定）</td>
+</tr>
+<tr>
+<td>飛行機(復路)</td>
+<td class="number-cell">¥35,000</td>
+<td class="number-cell">22</td>
+<td>人</td>
+<td class="number-cell">¥770,000</td>
+<td></td>
+</tr>
+<tr>
+<td>貸切バス</td>
+<td class="number-cell">¥150,000</td>
+<td class="number-cell">3</td>
+<td>日</td>
+<td class="number-cell">¥450,000</td>
+<td>空港〜石巻、市内移動</td>
+</tr>
+<tr>
+<td class="category-header" rowspan="3">宿泊費・食事</td>
+<td>宿泊費</td>
+<td class="number-cell">¥12,000</td>
+<td class="number-cell">44</td>
+<td>泊</td>
+<td class="number-cell">¥528,000</td>
+<td>22人×2泊</td>
+</tr>
+<tr>
+<td>食費(昼食)</td>
+<td class="number-cell">¥1,500</td>
+<td class="number-cell">44</td>
+<td>食</td>
+<td class="number-cell">¥66,000</td>
+<td>22人×2泊</td>
+</tr>
+<tr>
+<td>食費(夕食)</td>
+<td class="number-cell">¥3,000</td>
+<td class="number-cell">22</td>
+<td>食</td>
+<td class="number-cell">¥66,000</td>
+<td>祭り期間の夕食含む</td>
+</tr>
+<tr>
+<td class="category-header" rowspan="2">プログラム</td>
+<td>体験プログラム</td>
+<td class="number-cell">¥3,500</td>
+<td class="number-cell">22</td>
+<td>人</td>
+<td class="number-cell">¥77,000</td>
+<td>漁業体験・震災学習</td>
+</tr>
+<tr>
+<td>入館料</td>
+<td class="number-cell">¥1,000</td>
+<td class="number-cell">22</td>
+<td>人</td>
+<td class="number-cell">¥22,000</td>
+<td>石ノ森萬画館等</td>
+</tr>
+<tr>
+<td class="category-header">謝金</td>
+<td>謝金</td>
+<td class="number-cell">¥50,000</td>
+<td class="number-cell">2</td>
+<td>人</td>
+<td class="number-cell">¥100,000</td>
+<td>震災遺構ガイド、漁業体験インストラクター</td>
+</tr>
+<tr>
+<td class="category-header" rowspan="2">企画運営</td>
+<td>企画構成費</td>
+<td class="number-cell">¥2,000,000</td>
+<td class="number-cell">1</td>
+<td>回</td>
+<td class="number-cell">¥2,000,000</td>
+<td>18日間の全プログラムを企画</td>
+</tr>
+<tr>
+<td>コーディネート費用</td>
+<td class="number-cell">¥250,000</td>
+<td class="number-cell">5</td>
+<td>日</td>
+<td class="number-cell">¥750,000</td>
+<td>事前事後学習含め5日間の全プログラムを運営(メンター分含む)</td>
+</tr>
+<tr>
+<td class="category-header">手数料</td>
+<td>旅行手配 手数料</td>
+<td class="number-cell">-</td>
+<td class="number-cell">1</td>
+<td>回</td>
+<td class="number-cell">¥150,000</td>
+<td>旅行代理店への手数料</td>
+</tr>
+<tr>
+<td class="category-header">予備費</td>
+<td>予備費</td>
+<td class="number-cell">¥100,000</td>
+<td class="number-cell">1</td>
+<td>式</td>
+<td class="number-cell">¥100,000</td>
+<td>予備費</td>
+</tr>
+<tr class="total-row">
+<td colspan="5" style="text-align: right;">合計</td>
+<td class="number-cell">¥5,849,000</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<div class="per-person">【1人あたり費用】 ¥292,450（生徒20名換算）</div>
+<div class="note">※旅行時期の航空券価格変動や体験プログラムの内容により、金額が変更になる場合があります。</div>
+</div>
+<div class="footer"></div>
+</div>
+</body>
+</html>

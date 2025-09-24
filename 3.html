@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>プログラム概要</title>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+        .slide-container {
+            width: 1280px;
+            height: 720px;
+            position: relative;
+            background-color: #f8f9fa;
+        }
+        .header {
+            background-color: #1a3c6e;
+            color: white;
+            padding: 12px 32px;
+            font-size: 28px;
+            font-weight: 700;
+        }
+        .content-area {
+            padding: 16px 32px 12px 32px;
+            display: flex;
+            flex-direction: column;
+        }
+        .intro-text {
+            font-size: 18px;
+            color: #495057;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+        .timeline-container {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 30px;
+        }
+        .timeline-phase {
+            position: relative;
+            flex: 1;
+            text-align: center;
+            padding-top: 30px;
+        }
+        .timeline-phase::before {
+            content: '';
+            position: absolute;
+            top: 10px;
+            left: 0;
+            width: 100%;
+            height: 6px;
+            background-color: #17a2b8;
+        }
+        .timeline-phase:first-child::before {
+            left: 50%;
+            width: 50%;
+        }
+        .timeline-phase:last-child::before {
+            width: 50%;
+        }
+        .timeline-dot {
+            position: absolute;
+            top: 4px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 18px;
+            height: 18px;
+            background-color: #1a3c6e;
+            border-radius: 50%;
+        }
+        .timeline-label {
+            font-weight: 700;
+            color: #1a3c6e;
+            font-size: 17px;
+            margin-bottom: 10px;
+        }
+        .program-content {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-gap: 25px;
+        }
+        .program-card {
+            background-color: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        .program-title {
+            color: #1a3c6e;
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+        }
+        .program-content-flex {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+        .program-list {
+            color: #495057;
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 15px;
+            flex: 1;
+        }
+        .program-list ul {
+            list-style-type: none;
+            padding-left: 0;
+            margin: 0;
+        }
+        .program-list li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 8px;
+        }
+        .program-list li::before {
+            content: '・';
+            position: absolute;
+            left: 0;
+            color: #17a2b8;
+        }
+        .program-image {
+            width: 100%;
+            height: 140px;
+            border-radius: 4px;
+            object-fit: cover;
+        }
+        .footer {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background-color: #1a3c6e;
+        }
+    </style>
+</head>
+<body>
+<div class="slide-container">
+<div class="header">プログラム概要</div>
+<div class="content-area">
+<div class="intro-text">
+                美唄市小学6年生を対象とした2泊3日の修学旅行プログラムです。石巻川開き祭りの体験を中心に、事前・事後学習を含めた総合的な学びの機会を提供します。石巻の歴史と文化、震災からの復興、そして人々の思いに触れる体験を通じて、子どもたちの視野を広げます。
+            </div>
+<div class="timeline-container">
+<div class="timeline-phase">
+<div class="timeline-dot"></div>
+<div class="timeline-label">事前学習</div>
+</div>
+<div class="timeline-phase">
+<div class="timeline-dot"></div>
+<div class="timeline-label">Day 1</div>
+</div>
+<div class="timeline-phase">
+<div class="timeline-dot"></div>
+<div class="timeline-label">Day 2</div>
+</div>
+<div class="timeline-phase">
+<div class="timeline-dot"></div>
+<div class="timeline-label">Day 3</div>
+</div>
+<div class="timeline-phase">
+<div class="timeline-dot"></div>
+<div class="timeline-label">事後学習</div>
+</div>
+</div>
+<div class="program-content">
+<div class="program-card">
+<div class="program-title">準備と基礎知識の習得</div>
+<div class="program-content-flex">
+<div class="program-list">
+<ul>
+<li>石巻市の歴史・産業の調べ学習</li>
+<li>川村孫兵衛と川開き祭りの歴史学習</li>
+<li>東日本大震災について基礎知識習得</li>
+<li>グループ学習とテーマ設定</li>
+<li>現地での質問・調査内容の準備</li>
+</ul>
+</div>
+<img alt="川村孫兵衛像" class="program-image" src="https://page.gensparksite.com/slides_images/0af1f6ae93f3c0e543806386d64dfd6f.webp"/>
+</div>
+</div>
+<div class="program-card">
+<div class="program-title">現地体験と祭りへの参加</div>
+<div class="program-content-flex">
+<div class="program-list">
+<ul>
+<li>震災遺構（大川小学校）見学</li>
+<li>南浜復興祈念公園フィールドワーク</li>
+<li>水産業体験（カキ剥き等）</li>
+<li>川開き祭り参加（船競漕観覧）</li>
+<li>花火大会鑑賞と供養行事見学</li>
+<li>石巻小学生との交流会</li>
+</ul>
+</div>
+<img alt="孫兵衛船競漕" class="program-image" src="https://page.gensparksite.com/slides_images/a719b67fca27c0a4a66d55d8a408a081.jpg"/>
+</div>
+</div>
+<div class="program-card">
+<div class="program-title">振り返りと成果発信</div>
+<div class="program-content-flex">
+<div class="program-list">
+<ul>
+<li>「自分が学んだリーダーシップ」発表準備</li>
+<li>事前学習と現地体験の比較・考察</li>
+<li>修学旅行成果発表会（保護者・地域向け）</li>
+<li>「地域とリーダーシップ」振り返りワーク</li>
+<li>次年度へつなぐ提案作成</li>
+</ul>
+</div>
+<img alt="大川小学校震災遺構" class="program-image" src="https://page.gensparksite.com/slides_images/ad6df1f1c5c5a9b508640ead5c14e35c.jpg"/>
+</div>
+</div>
+</div>
+</div>
+<div class="footer"></div>
+</div>
+</body>
+</html>

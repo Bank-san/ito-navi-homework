@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>旅程表</title>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+        .slide-container {
+            width: 1280px;
+            height: 720px;
+            position: relative;
+            background-color: #f8f9fa;
+        }
+        .header {
+            background-color: #1a3c6e;
+            color: white;
+            padding: 12px 32px;
+            font-size: 28px;
+            font-weight: 700;
+        }
+        .content-area {
+            padding: 16px 32px 12px 32px;
+        }
+        .intro-text {
+            font-size: 14px;
+            color: #495057;
+            margin-bottom: 10px;
+        }
+        .schedule-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 12px;
+        }
+        .schedule-table th {
+            background-color: #1a3c6e;
+            color: white;
+            padding: 8px 10px;
+            text-align: center;
+            font-weight: 500;
+            border: 1px solid #dee2e6;
+        }
+        .schedule-table td {
+            padding: 8px 10px;
+            border: 1px solid #dee2e6;
+            vertical-align: top;
+        }
+        .schedule-table tr:nth-child(even) td {
+            background-color: #f1f3f5;
+        }
+        .schedule-table tr:nth-child(odd) td {
+            background-color: white;
+        }
+        .day-header {
+            background-color: #2c5282 !important;
+            color: white;
+            font-weight: 700;
+            text-align: center;
+        }
+        .time-cell {
+            font-weight: 700;
+            color: #2c5282;
+            width: 70px;
+            text-align: center;
+        }
+        .program-cell {
+            width: 360px;
+        }
+        .location-cell {
+            width: 140px;
+        }
+        .transport-cell {
+            width: 230px;
+        }
+        .bullet-list {
+            margin: 0;
+            padding-left: 18px;
+        }
+        .bullet-list li {
+            margin-bottom: 2px;
+        }
+        .footer {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background-color: #1a3c6e;
+        }
+        .note {
+            font-size: 12px;
+            color: #6c757d;
+            margin-top: 10px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+<div class="slide-container">
+<div class="header">旅程表</div>
+<div class="content-area">
+<div class="intro-text">
+                美唄市小学6年生(20名)対象の石巻川開き祭り修学旅行プログラム(2泊3日)の詳細行程表です。事前学習から事後学習まで含めた一連のプログラムとなっています。
+            </div>
+<table class="schedule-table">
+<thead>
+<tr>
+<th style="width: 80px;">項目</th>
+<th style="width: 380px;">プログラム</th>
+<th style="width: 150px;">訪問地</th>
+<th style="width: 250px;">移動・宿泊経路</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="day-header" colspan="4">事前学習 (美唄市)</td>
+</tr>
+<tr>
+<td class="time-cell">午前</td>
+<td class="program-cell">
+<ul class="bullet-list">
+<li>導入ワークショップ</li>
+<li>修学旅行の目的説明</li>
+<li>石巻の歴史と東日本大震災についての基礎知識</li>
+</ul>
+</td>
+<td class="location-cell">美唄市役所</td>
+<td class="transport-cell">-</td>
+</tr>
+<tr>
+<td class="time-cell">午後</td>
+<td class="program-cell">
+<ul class="bullet-list">
+<li>グループ調べ学習</li>
+<li>川村孫兵衛と北上川改修</li>
+<li>石巻川開き祭りの歴史と意義</li>
+<li>供養行事・船競漕・花火の意味</li>
+</ul>
+</td>
+<td class="location-cell">美唄市役所</td>
+<td class="transport-cell">-</td>
+</tr>
+<tr>
+<td class="day-header" colspan="4">Day 1 (8月1日)</td>
+</tr>
+<tr>
+<td class="time-cell">午前</td>
+<td class="program-cell">
+<ul class="bullet-list">
+<li>結団式</li>
+<li>新千歳空港へ移動</li>
+<li>フライトで仙台空港へ</li>
+</ul>
+</td>
+<td class="location-cell">美唄市役所<br/>新千歳空港</td>
+<td class="transport-cell">
+                            貸切バス（美唄→新千歳）<br/>
+                            飛行機（新千歳→仙台）
+                        </td>
+</tr>
+<tr>
+<td class="time-cell">午後</td>
+<td class="program-cell">
+<ul class="bullet-list">
+<li>石巻市内へ移動</li>
+<li>宿泊施設チェックイン</li>
+<li>石ノ森萬画館見学</li>
+</ul>
+</td>
+<td class="location-cell">仙台市<br/>石巻市</td>
+<td class="transport-cell">
+                            貸切バス（仙台→石巻）<br/>
+                            石巻市内宿泊
+                        </td>
+</tr>
+<tr>
+<td class="day-header" colspan="4">Day 2 (8月2日)</td>
+</tr>
+<tr>
+<td class="time-cell">午前</td>
+<td class="program-cell">
+<ul class="bullet-list">
+<li>震災遺構（大川小学校）見学</li>
+<li>南浜復興祈念公園フィールドワーク</li>
+</ul>
+</td>
+<td class="location-cell">石巻市</td>
+<td class="transport-cell">市内移動（貸切バス）</td>
+</tr>
+ 
+ 
+</tbody>
+</table>
+<div class="note">このスライドは Day 2 までです。続きは「4-2.html」（次スライド）をご覧ください。</div>
+<div class="note">※プログラム内容は現地の状況や天候により変更になる場合があります。</div>
+</div>
+<div class="footer"></div>
+</div>
+</body>
+</html>
