@@ -1,0 +1,48 @@
+:root { --vh: 1vh; /* 既存 */ --s: 1; /* 追加：スケール */ }
+
+html, body { height: 100%; margin: 0; background: #111; overflow: hidden; }
+
+/* Swiperは常に“見えている高さいっぱい” */
+.swiper { width: 100vw; height: calc(var(--vh) * 100); }
+
+/* ステージ（余白＝レターボックス）は中央寄せ */
+.swiper-slide { display: grid; place-items: center; }
+.stage {
+  width: 100vw;
+  height: calc(var(--vh) * 100);
+  display: grid;
+  place-items: center;
+  background: #111; /* 余白の色（任意） */
+  overflow: hidden;
+}
+
+/* フレームは16:9の表示枠（ここに“縮小後”のスライドを入れる） */
+.frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  width: min(100vw, calc(var(--vh) * 100 * 16 / 9));
+  max-height: calc(var(--vh) * 100);
+  background: #111; /* レターボックス色：スライド外周 */
+  box-shadow: 0 10px 30px rgba(0,0,0,.4);
+  overflow: hidden;
+}
+
+/* ★肝：iframeを固定1280x720として中央に置き、外側でscaleする */
+.scaler {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 1280px;
+  height: 720px;
+  transform-origin: center center;
+  transform: translate(-50%, -50%) scale(var(--s));
+}
+
+/* iframeは枠いっぱい（=固定キャンバスに等倍で入る） */
+.slide-iframe {
+  display: block;
+  border: none;
+  width: 100%;
+  height: 100%;
+  background: #fff;
+}
